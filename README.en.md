@@ -4,7 +4,7 @@
 
 **A mode library for bent waveguides on anisotropic thin films · propagation and phase outside the solver**
 
-The modes of bent waveguides are solved once over a grid of curvature and heading and stored; changing the radius, angle or shape of a bend afterwards is a single matrix product.
+The current material system is X-cut lithium niobate with straight waveguides along crystal Y. The modes of bent waveguides are solved once over a grid of width × curvature × heading and stored; changing the radius, angle or shape of a bend afterwards is a single matrix product, so bend shapes can be optimized quickly outside the solver and the phase of every bend comes out with it.
 
 [简体中文](README.md) · **English**
 
